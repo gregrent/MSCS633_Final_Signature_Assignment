@@ -1,0 +1,32 @@
+{
+  "name": "Fairness Evaluation Using AIF360",
+  "version": "1.0.0",
+  "description": "This project evaluates fairness in AI decision-making using IBM's AI Fairness 360 toolkit and applies reweighing to mitigate bias on the German Credit dataset.",
+  "author": " Gregory Renteria",
+  "license": "MIT",
+  "entry_point": "final_signature_assignment.py",
+  "dependencies": [
+    "aif360",
+    "scikit-learn",
+    "pandas",
+    "matplotlib",
+    "numpy"
+  ],
+  "datasets": [
+    {
+      "name": "German Credit Dataset",
+      "source": "AIF360 built-in",
+      "sensitive_attribute": "sex",
+      "privileged_group": "sex=1 (male)",
+      "unprivileged_group": "sex=0 (female)"
+    }
+  ],
+  "outputs": [
+    "Bias mitigation metrics (Disparate Impact, Equal Opportunity Difference)",
+    "Model accuracy comparison",
+    "Matplotlib bar chart (visualization)"
+  ],
+  "bias_mitigation_algorithm": "Reweighing",
+  "toolkit": "AI Fairness 360 by IBM",
+  "last_updated": "2025-08-16"
+}
